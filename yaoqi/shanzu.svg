@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="95" ry="12" fill="#3a3028"/>
+  <path d="M75 165 Q70 85 110 35 Q155 10 200 35 Q240 85 235 165 L235 180 Q240 190 235 195 L75 195 Q70 190 75 180 Z" fill="#5c3a1a" stroke="#3d2210" stroke-width="2"/>
+  <ellipse cx="170" cy="95" rx="25" ry="38" fill="#7a4a4a" opacity="0.4"/>
+  <path d="M145 110 L158 85 L175 110" stroke="#4a3728" stroke-width="2" fill="none"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">大叶活血储酒瓮</text>
+</svg>

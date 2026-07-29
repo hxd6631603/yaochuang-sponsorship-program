@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="85" ry="12" fill="#3a3028"/>
+  <path d="M85 165 Q80 125 100 95 Q135 65 175 65 Q210 65 230 95 Q250 125 245 165 L245 180 Q250 190 245 195 L85 195 Q80 190 85 180 Z" fill="#4a3728" stroke="#2d2015" stroke-width="2"/>
+  <path d="M130 120 L130 85 M150 125 L150 75 M170 120 L170 85" stroke="#5c4a3a" stroke-width="3"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">五指掌纹砂锅</text>
+</svg>

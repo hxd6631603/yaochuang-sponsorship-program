@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="90" ry="12" fill="#3a3028"/>
+  <path d="M90 155 Q85 100 115 55 Q150 25 185 55 Q215 100 210 155 L210 170 Q215 180 210 185 L90 185 Q85 180 90 170 Z" fill="#6b4a2f" stroke="#4a3520" stroke-width="2"/>
+  <path d="M115 115 L145 85 L175 105" stroke="#3d2817" stroke-width="3" fill="none"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">虎纹瑶药罐</text>
+</svg>

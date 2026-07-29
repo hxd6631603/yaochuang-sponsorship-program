@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="75" ry="12" fill="#3a3028"/>
+  <path d="M95 170 Q90 155 105 140 Q145 120 185 120 Q225 120 245 140 Q260 155 255 170 L255 185 Q260 195 255 200 L95 200 Q90 195 95 185 Z" fill="#5c4a1a" stroke="#3d2f10" stroke-width="2"/>
+  <circle cx="125" cy="150" r="5" fill="#7a5a25"/>
+  <circle cx="155" cy="150" r="5" fill="#7a5a25"/>
+  <circle cx="185" cy="150" r="5" fill="#7a5a25"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">金珠药纹浅碟</text>
+</svg>

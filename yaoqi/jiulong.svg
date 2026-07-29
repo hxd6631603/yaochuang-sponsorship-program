@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="100" ry="12" fill="#3a3028"/>
+  <path d="M65 165 Q60 80 100 30 Q150 0 200 30 Q240 80 235 165 L235 180 Q240 190 235 195 L65 195 Q60 190 65 180 Z" fill="#3d2817" stroke="#24170f" stroke-width="2"/>
+  <path d="M115 95 Q135 75 155 95" stroke="#4a3728" stroke-width="2" fill="none"/>
+  <path d="M180 90 Q200 65 220 90" stroke="#4a3728" stroke-width="2" fill="none"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">羊蹄纹药膳大缸</text>
+</svg>

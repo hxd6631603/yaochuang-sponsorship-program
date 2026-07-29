@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#2d251f"/>
+  <ellipse cx="150" cy="185" rx="95" ry="12" fill="#3a3028"/>
+  <path d="M70 160 Q65 85 100 35 Q150 5 200 35 Q235 85 230 160 L230 175 Q235 185 230 190 L70 190 Q65 185 70 175 Z" fill="#8b2323" stroke="#5c1818" stroke-width="2"/>
+  <ellipse cx="175" cy="85" rx="28" ry="42" fill="#a33a3a" opacity="0.4"/>
+  <text x="150" y="35" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" fill="#c47d4c">红窑活血养生坛</text>
+</svg>
